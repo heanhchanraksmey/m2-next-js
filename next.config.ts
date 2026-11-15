@@ -12,6 +12,24 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  // configure image 
+  images:{
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'cdn.shadcnblocks.com',
+      },
+      {
+        protocol: 'https',
+        hostname: 'cdn.dummyjson.com',
+      },
+      {
+        protocol: 'https',
+        hostname: 'encrypted-tbn0.gstatic.com',
+      }
+    ]
+  }
 };
+
 
 export default nextConfig;
