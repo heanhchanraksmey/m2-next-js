@@ -10,7 +10,7 @@ export default function SearchPage(){
             PathName:{pathName}
             <button className="border p-4 rounded "
             onClick={() => router.push('/')}>
-                HOme
+                Home
             </button>
 
              <button className="border p-4 rounded "
